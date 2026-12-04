@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Iluminarce Proyectos · Facturación</title>
+<meta name="theme-color" content="#0a0a0a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Iluminarce">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  html,body{margin:0;height:100%;background:#0a0a0a;overflow:hidden}
+  iframe{position:fixed;top:0;left:0;width:100%;height:100%;border:0;display:block}
+  .aviso{position:fixed;inset:auto 0 0 0;padding:14px 18px;font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#cfcac7;text-align:center}
+</style>
+</head>
+<body>
+<p class="aviso" id="aviso">Cargando la plataforma… Si no avanza, tu navegador no es compatible (por ejemplo, Opera Mini con ahorro de datos): abre esta liga en Chrome, Safari, Edge o Firefox.</p>
+<iframe id="app" title="Iluminarce Proyectos · Facturación" src="https://script.google.com/macros/s/AKfycbzGNOYVxCDSbsfY5NhgQp_Y99OPKv3pBwLisFWkeWzCm-icUPIbFcQupAWOA8SYr0KxrQ/exec" allow="camera; clipboard-write; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<script>
+  document.getElementById('app').addEventListener('load', function () { var a = document.getElementById('aviso'); if (a) a.remove(); });
+</script>
+</body>
+</html>
